@@ -28,7 +28,7 @@ serde_json = { version = "1.0.117", features = ["std"], default-features = false
 tokio = { version = "1.44.2", features = ["time"], optional = true } # Async Client Transport
 
 [dev-dependencies]
-electrsd = { version = "0.42.0", default-features = false, features = ["legacy", "esplora_a33e97e1", "bitcoind_download", "bitcoind_29_0"] }
+electrsd = { version = "0.43.2", default-features = false, features = ["legacy", "esplora_a33e97e1", "bitcoind_download", "bitcoind_29_0"] }
 tokio = { version = "1.44.2", features = ["full"] }
 # Transitive dependency pins:
 backtrace = { version = "0.3.74" } # blame: bitreq@0.4.0 -> tokio-rustls@0.26.4 -> tokio@1.44.2 -> backtrace@0.3.58 -> miniz_oxide@0.4.0 -> adler@0.2.1 (RUSTSEC-2025-0056: unmaintained)
