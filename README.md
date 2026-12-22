@@ -43,6 +43,14 @@ Available recipes:
     zizmor     # Run Zizmor Static Analysis [alias: z]
 ```
 
+### Benchmarks
+
+To run the request benchmark:
+
+```console
+~$ cargo rbmt run --toolchain stable --lockfile recent -- bench --bench requests --no-default-features --features blocking,async,tokio
+```
+
 ## Security Policy
 
 To report a security issue, please refer to the [security policy](SECURITY.md).
