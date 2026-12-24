@@ -19,6 +19,12 @@ rust-version = "1.75.0" # MSRV
 name = "esplora_client"
 path = "src/lib.rs"
 
+[[bench]]
+name = "requests"
+harness = false
+test = false
+required-features = ["blocking", "async", "tokio"]
+
 [dependencies]
 bitcoin = { version = "0.32", features = ["serde", "std"], default-features = false }
 bitreq = { version = "0.4.0", optional = true }
